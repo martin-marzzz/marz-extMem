@@ -1,2 +1,4 @@
 skip_file.txt
 .env
+try_jn.ipynb
+.ipynb_checkpoints/
