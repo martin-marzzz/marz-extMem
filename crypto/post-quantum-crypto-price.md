@@ -1,2 +1,7 @@
-# Why the recent huge drop on crypto price? Can Bitcoin price become 0 in the near future?
+# Quantum Fear: Why Crypto Crashed in Dec 2026, and Could Bitcoin Go to Zero?
 
+'''mermaid
+timeline
+    title Quantum vs Crypto
+    2026 Dec : Crypto Crashed
+'''
